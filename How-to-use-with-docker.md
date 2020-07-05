@@ -2,7 +2,7 @@
 (Requires you to have Docker installed)
 
 1. Git clone open-publisher repo
-  - `https://github.com/chrisanthropic/Open-Publisher.git`
+  - `https://github.com/Blake-Eryx/Open-Publisher.git`
 
 2. Build the container
   - `docker build -t open-publisher .`
