@@ -101,7 +101,7 @@ Customize the contents of `Source/_includes/amazon_review.md`, `Source/_includes
 * **Bio**: This page is used as a bio page for more information about the author.
 
 * **License**: This is the license page. We default to the Creative Commons Attribution-NonCommercial-ShareAlike license because that's what we personally use. Feel free to modify it to your preferred license.
-  * NOTE: Due to technological limitations the license page here IS NOT used when creating a print-ready PDF which uses it's own license page as defined in the LaTeX template at `Pandoc/templates/cs-5x8-pdf.latex` in the "Create a copyright page" block.
+  * NOTE: Due to technical limitations, the license page here IS NOT used when creating a print-ready PDF which uses it's own license page as defined in the LaTeX template at `Pandoc/templates/cs-5x8-pdf.latex` in the "Create a copyright page" block.
 
 ## Build Your Book
 Use Rake script to create your books by running `docker run -v $PWD/input:/Open-Publisher/Source -v $PWD/output:/Open-Publisher/Books -it open-publisher rake $FORMAT[$TITLE]`
