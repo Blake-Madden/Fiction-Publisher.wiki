@@ -44,7 +44,7 @@ dedication: Optional dedication.
 toc: Whether to include a table of contents in the print output (true or false).
 toc-title: The header text for the Table of Contents (default is "Content").
 
-top-margin: The top margin in the print output (headers will be *inside* of the text body).
+top-margin: The top margin in the print output (headers will be inside of the text body).
 bottom-margin: The bottom margin in the print output.
 inner-margin: The inner/gutter margin in the print output.
 outer-margin: The outer margin in the print output.
