@@ -9,5 +9,5 @@ If you're curious about how everything works you can optionally read the [Struct
 
 Once you're ready to start running commands, you can choose to use any of the three methods below:
 - [Bash](https://github.com/Blake-Eryx/Open-Publisher/wiki/How-to-use-with-bash)
-- [Docker](https://github.com/Blake-Eryx/Open-Publisher/wiki/https://github.com/Blake-Eryx/Open-Publisher/wiki/How-to-use-with-docker)
+- [Docker](https://github.com/Blake-Eryx/Open-Publisher/wiki/How-to-use-with-docker)
 - [Rake](https://github.com/Blake-Eryx/Open-Publisher/wiki/How-to-use-with-rake)
