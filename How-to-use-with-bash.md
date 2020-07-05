@@ -16,7 +16,7 @@ Run the command `. new.sh` and enter the title of your book when prompted.
 Paste your manuscript in `Source/_includes/$BOOK-TITLE/chapters.md`
 
 ## Update Your MetaData
-The beginning of your `Source/_includes/$BOOK-TITLE/chapters.md` contains "YAML Front Matter" and is used to define metadata about your book that we use in various places for various templates. Anything with an asterisk is optional.
+The beginning of your `Source/_includes/$BOOK-TITLE/chapters.md` contains "YAML Front Matter" and is used to define metadata about your book that we use in various places for various templates. Anything with an asterisk is optional. (Note that YAML sections should not have blank lines in them, blank lines shown below are for clarity.)
 
 ```
 ---
