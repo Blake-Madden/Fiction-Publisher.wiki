@@ -21,7 +21,9 @@ The beginning of your `Source/_includes/$BOOK-TITLE/chapters.md` contains "YAML 
 ```
 ---
 title: Title of your book
+title-latex*: Latex formatted title (will override "title" value on the title page of PDF and print output).
 subtitle*: Optional subtitle
+subtitle-latex*: Latex formatted subtitle (will override "subtitle" value on the title page of PDF and print output).
 author: Author Name
 website: Author Website
 
