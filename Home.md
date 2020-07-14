@@ -5,7 +5,7 @@ If you've never used Open Publisher 2 before then I recommend you go in this ord
 - [Requirements & Installation](https://github.com/Blake-Eryx/Open-Publisher2/wiki/1.-Requirements-&-installation)
 - [Workflow](https://github.com/Blake-Eryx/Open-Publisher2/wiki/2.-Workflow)
 
-If you're curious about how everything works you can optionally read the [Structure](https://github.com/Blake-Eryx/Open-Publisher/wiki/Structure) entry.
+If you're curious about how everything works you can optionally read the [Structure](https://github.com/Blake-Eryx/Open-Publisher2/wiki/Structure) entry.
 
 Once you're ready, following these instructions to build:
 - [Bash](https://github.com/Blake-Eryx/Open-Publisher2/wiki/How-to-use-with-bash)
