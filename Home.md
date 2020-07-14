@@ -1,6 +1,6 @@
 Hello!
 
-If you've never used Open Publisher before then I recommend you go in this order:
+If you've never used Open Publisher 2 before then I recommend you go in this order:
 
 - [Requirements & Installation](https://github.com/Blake-Eryx/Open-Publisher2/wiki/1.-Requirements-&-installation)
 - [Workflow](https://github.com/Blake-Eryx/Open-Publisher2/wiki/2.-Workflow)
