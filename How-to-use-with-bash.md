@@ -64,6 +64,8 @@ contributors*:
       artist*: Who created the art of your book cover
       editor*: Who edited your book
 
+header-includes*: Raw content to embed in the template file's header (e.g., Latex commands)
+
 book1*: 
     - title*: Optional books to include on the title page
       link*: If you include Amazon links here, they'll get linked in the Amazon version
