@@ -11,14 +11,14 @@ This directory holds stuff that Pandoc needs.
 ### Pandoc/css
 This is the stylesheet used when creating epub and mobi/Amazon files.
 
-### Pandoc/templates
+#### Pandoc/templates
 This folder contains the custom templates Open-Publisher uses when converting files with Pandoc.
 
-### Pandoc/templates/bibliography
+#### Pandoc/templates/bibliography
 This folder contains the custom templates bibliography templates.
 
-### Pandoc/templates/biography
+#### Pandoc/templates/biography
 This folder contains the custom templates biography templates.
 
-### Pandoc/templates/copyright
+#### Pandoc/templates/copyright
 This folder contains the custom templates copyright templates. You can select which template to use using the **copyright-page** field in your **config.yml** file.
