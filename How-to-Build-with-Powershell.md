@@ -1,6 +1,6 @@
 ## Organize Book Projects
 First create the folder for your books:
-  - `New.ps1`: this will create a *Books* folder
+  - `New.ps1`: this will create a **Books** folder
   - Copy your Manuskript project(s) into this folder
   - `New.ps1`: this will add a **config.yml** file to each book project
 
