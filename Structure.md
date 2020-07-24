@@ -10,7 +10,7 @@ This directory holds stuff that Pandoc needs.
 ## Pandoc/css
 This is the stylesheet used when creating epub and mobi/Amazon files.
 
-### Pandoc/templates
+## Pandoc/templates
 This folder contains the custom templates Open-Publisher uses when converting files with Pandoc.
 
 ### Pandoc/templates/bibliography
