@@ -2,10 +2,10 @@
 First create the folder for your books:
   - `New.ps1`: this will create a *Books* folder
   - Copy your Manuskript project(s) into this folder
-  - `New.ps1`: this will add a *config.yml* file to each book project
+  - `New.ps1`: this will add a **config.yml** file to each book project
 
 ## Update Your MetaData
-Each book project will contain a *config.yml*, which is used to define metadata about your book. Below is an example *config.yml* (anything with an asterisk is optional).
+Each book project will contain a **config.yml**, which is used to define metadata about your book. Below is an example **config.yml** (anything with an asterisk is optional).
 
 ```
 ---
@@ -60,10 +60,10 @@ book1*:
       link*: If you include Amazon links here, they'll get linked in the Amazon version
 book2*:
     - title*: Add a second book
-      link*: http://www.amazon.com/dp/B0090NFRY2
+      link*: http://www.amazon.com/dp/XXXXXXXXX
 book3*:
     - title*: This handles up to 5 books
-      link*: http://www.amazon.com/dp/B00HE5I1BE
+      link*: http://www.amazon.com/dp/XXXXXXXXX
 ---
 ```
 
