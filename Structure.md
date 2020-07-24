@@ -1,6 +1,6 @@
 # Structure
 ## Books
-This folder holds your Book projects (preferably in Manuskript format).
+This folder holds your Book projects (preferably in [Manuskript](https://github.com/olivierkes/manuskript) format).
 
 ### Books/Output
 This folder holds your finished books. Inside you'll find a folder for each book you've created, containing every format you've created for it.
