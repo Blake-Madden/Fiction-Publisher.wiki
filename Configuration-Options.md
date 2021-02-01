@@ -1,8 +1,6 @@
 Book projects can be configured in the **config.yml** file, which supports the following:
 
----
-title: Title of your book
----
+```
 title: Title of your book
 title-latex: LaTeX-formatted title to use in PDF output (will override `title`)
 title-html: HTML-formatted title to use in e-book output (will override `title`)
@@ -60,4 +58,4 @@ book3*:
     
 review*:
     - amazon*: https://www.amazon.com/review/create-review?asin=B007UIYEAW | Optional Amazon url to review your book.
----
+```
