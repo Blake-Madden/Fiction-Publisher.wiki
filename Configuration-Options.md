@@ -46,6 +46,11 @@ toc-title: The title of the table of contents
 ```
 copyright-page: The type of copyright page. Can be "commercial" or "creative-commons"
 
+contributors:
+    - designer: Who designed your book/cover
+      artist: Who created the art of your book cover
+      editor: Who edited your book
+
 impression-line-years: 2-digit years for the book's printing (going from right-to-left). For example, "25 24 23 33 21"
 impression-line-printings: Printing numbers (going from left-to-right). For example, "1 2 3 4 5"
 ```
@@ -70,11 +75,12 @@ drop-cap-style: The drop cap still to use. Can be "default," "romance," "blockle
 ```
 dedication: Optional dedication
 ```
-      
-contributors:
-    - designer: Who designed your book/cover
-      artist: Who created the art of your book cover
-      editor: Who edited your book
+
+### Colophon
+```
+colophon: true or false to include a colophon page in the PDF output
+```
+
 
 book1: 
     - title: Optional books to include on the title page
