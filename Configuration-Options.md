@@ -2,11 +2,11 @@ Book projects can be configured in the **config.yml** file, which supports the f
 
 ```
 title: Title of your book
-title-latex: LaTeX-formatted title to use in PDF output (will override `title`)
-title-html: HTML-formatted title to use in e-book output (will override `title`)
+title-latex: LaTeX-formatted title to use in PDF output (will override **title**)
+title-html: HTML-formatted title to use in e-book output (will override **title**)
 subtitle: Optional subtitle
-subtitle-latex: LaTeX-formatted subtitle to use in PDF output (will override `subtitle`)
-subtitle-html: HTML-formatted title to use in e-book output (will override `subtitle`)
+subtitle-latex: LaTeX-formatted subtitle to use in PDF output (will override **subtitle**)
+subtitle-html: HTML-formatted title to use in e-book output (will override **subtitle**)
 author: Author Name
 website: Author Website
 
@@ -20,10 +20,10 @@ cover-image: Source/images/YOUR-IMAGE.jpg
 toc: `true` or `false` to include a table of contents for the chapters
 toc-title: The title of the table of contents
 
-top-margin: The top margin of the pages for PDF output (e.g., `.5in`)
-bottom-margin: The bottom margin of the pages for PDF output (e.g., `.5in`)
-inner-margin: The inner margin of the pages for PDF output (e.g., `.5in`)
-outer-margin: The outer margin of the pages for PDF output (e.g., `.5in`)
+top-margin: The top margin of the pages for PDF output (e.g., **.5in**)
+bottom-margin: The bottom margin of the pages for PDF output (e.g., **.5in**)
+inner-margin: The inner margin of the pages for PDF output (e.g., **.5in**)
+outer-margin: The outer margin of the pages for PDF output (e.g., **.5in**)
 
 publisher: Publisher of your book
 rights: A single sentence regarding the licensing of your book
@@ -36,8 +36,8 @@ identifier:
     - scheme: UUID
       text: A unique UUID for your ebook.
 
-impression-line-years: 2-digit years for the book's printing (going from right-to-left). For example, `25 24 23 33 21`
-impression-line-printings: Printing numbers (going from left-to-right). For example, `1 2 3 4 5`
+impression-line-years: 2-digit years for the book's printing (going from right-to-left). For example, **25 24 23 33 21**
+impression-line-printings: Printing numbers (going from left-to-right). For example, **1 2 3 4 5**
 
 dedication: Optional dedication.
       
