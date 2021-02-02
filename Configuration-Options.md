@@ -102,7 +102,8 @@ book5:
 author-bio: The author's biography
 ```
 
-### Validation
+### Validation & Testing
 ```
 emphasis-check: Semicolon-separated list of phrases that should be italicized
+debug: True to show lines drawn around text, footer, header, and margin note areas (PDF output)
 ```
