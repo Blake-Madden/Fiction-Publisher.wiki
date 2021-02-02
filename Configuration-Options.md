@@ -27,8 +27,8 @@ isbn-13: Optional 13 digit ISBN of your print book
 epub-isbn: Optional ISBN of your epub
 
 identifier:
-    - scheme: UUID
-      text: A unique UUID for your ebook
+  scheme: UUID
+  text: A unique UUID for your ebook
 ```
 
 ### Cover
