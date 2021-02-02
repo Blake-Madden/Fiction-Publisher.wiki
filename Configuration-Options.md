@@ -63,7 +63,7 @@ inner-margin: The inner margin of the pages for PDF output (e.g., ".5in")
 outer-margin: The outer margin of the pages for PDF output (e.g., ".5in")
 
 chapter-heading: Format for chapter headings. Can be "romance-cursive," "romance-calligraphy," or "default"
-fancy-chapter: A style from the [fncychap](https://www.ctan.org/pkg/fncychap) LaTeX package (will override chapter-heading)
+fancy-chapter: A style from the "fncychap" LaTeX package (will override chapter-heading)
 
 scene-separator-latex: This will replace *** scene separators in PDF output
 scene-separator-html: This will replace *** scene separators in ePub output
