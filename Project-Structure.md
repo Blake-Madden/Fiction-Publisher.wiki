@@ -27,4 +27,4 @@ This folder contains the custom templates bibliography templates.
 This folder contains the custom templates biography templates.
 
 ### Pandoc/templates/copyright
-This folder contains the custom templates copyright templates. You can select which template to use using the **copyright-page** field in your **config.yml** file.
+This folder contains the custom templates copyright templates. You can select which template to use using the `copyright-page` field in your **config.yml** file.
