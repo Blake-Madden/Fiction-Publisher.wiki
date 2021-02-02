@@ -38,7 +38,7 @@ cover-image: Source/images/YOUR-IMAGE.jpg
 
 ### Table of Contents
 ```
-toc: `true` or `false` to include a table of contents for the chapters
+toc: "true" to include a table of contents for the chapters
 toc-title: The title of the table of contents
 ```
 
@@ -80,7 +80,7 @@ dedication: Optional dedication
 
 ### Colophon
 ```
-colophon: true or false to include a colophon page in the PDF output
+colophon: "true" to include a colophon page in the PDF output
 ```
 
 ### Series Page
@@ -105,5 +105,5 @@ author-bio: The author's biography
 ### Validation & Testing
 ```
 emphasis-check: Semicolon-separated list of phrases that should be italicized
-debug: True to show lines drawn around text, footer, header, and margin note areas (PDF output)
+debug: "true" to show lines drawn around text, footer, header, and margin note areas (PDF output)
 ```
