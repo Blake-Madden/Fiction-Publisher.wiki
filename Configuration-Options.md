@@ -3,11 +3,11 @@ Book projects can be configured in the **config.yml** file, which supports the f
 ### Title & Author
 ```
 title: Title of your book
-title-latex: LaTeX-formatted title to use in PDF output (will override **title**)
-title-html: HTML-formatted title to use in e-book output (will override **title**)
+title-latex: LaTeX-formatted title to use in PDF output (will override "title")
+title-html: HTML-formatted title to use in e-book output (will override "title")
 subtitle: Optional subtitle
-subtitle-latex: LaTeX-formatted subtitle to use in PDF output (will override **subtitle**)
-subtitle-html: HTML-formatted title to use in e-book output (will override **subtitle**)
+subtitle-latex: LaTeX-formatted subtitle to use in PDF output (will override "subtitle")
+subtitle-html: HTML-formatted title to use in e-book output (will override "subtitle")
 author: Author Name
 website: Author Website
 ```
