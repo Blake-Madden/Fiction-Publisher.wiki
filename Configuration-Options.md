@@ -62,13 +62,15 @@ bottom-margin: The bottom margin of the pages for PDF output (e.g., ".5in")
 inner-margin: The inner margin of the pages for PDF output (e.g., ".5in")
 outer-margin: The outer margin of the pages for PDF output (e.g., ".5in")
 
-chapter-heading: Format for chapter headings. Can be "romance-cursive," "romance-calligraphy," or "default."
+chapter-heading: Format for chapter headings. Can be "romance-cursive," "romance-calligraphy," or "default"
 fancy-chapter: A style from the [fncychap](https://www.ctan.org/pkg/fncychap) LaTeX package (will override chapter-heading)
 
 scene-separator-latex: This will replace *** scene separators in PDF output
 scene-separator-html: This will replace *** scene separators in ePub output
 
-drop-cap-style: The drop cap still to use. Can be "default," "romance," "blockletter," or "none."
+drop-cap-style: The drop cap still to use. Can be "default," "romance," "blockletter," or "none"
+
+no-hyphenate-list: Words that should not be split across lines (PDF output)
 ```
 
 ### Dedication Page
@@ -81,17 +83,26 @@ dedication: Optional dedication
 colophon: true or false to include a colophon page in the PDF output
 ```
 
-
+### Series Page
+```
 book1: 
     - title: Optional books to include on the title page
-      link: If you include Amazon links here, they'll get linked in the Amazon version
 book2:
     - title: Add a second book
-      link: http://www.amazon.com/dp/B0090NFRY2
 book3:
-    - title: This handles up to 5 books
-      link: http://www.amazon.com/dp/B00HE5I1BE
-    
-review:
-    - amazon: https://www.amazon.com/review/create-review?asin=B007UIYEAW | Optional Amazon url to review your book.
+    - title: Third book
+book4:
+    - title: Fourth book
+book5:
+    - title: Fifth book
+```
+
+### Author Bio
+```
+author-bio: The author's biography
+```
+
+### Validation
+```
+emphasis-check: Semicolon-separated list of phrases that should be italicized
 ```
