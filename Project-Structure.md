@@ -28,3 +28,6 @@ This folder contains the custom templates biography templates.
 
 ### Pandoc/templates/copyright
 This folder contains the custom templates copyright templates. You can select which template to use using the `copyright-page` field in your **config.yml** file.
+
+### Pandoc/fonts
+This folder contains any font files (TTF, OFT) you would like to use in your PDF output.
